@@ -4,7 +4,7 @@
 
 [ Documentación del proyecto IEEE830](https://docs.google.com/document/d/1BVSyEpB4cIowq7-qLGHVGBkFfquapBKP/edit)
 ***
-# Meetings
+
 ## Sprint planning
 Realizada el día 03/09 a las 16 horas.
  
