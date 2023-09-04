@@ -31,6 +31,41 @@ Maximiliano Nastrai compartió la maquetación de la app a desarrollar. Dividimo
 - Mariquena Allosa (mariquenaallosa): Enciclopedia 1.
 - Braian Maximiliano Oviedo: Registro.
 
+DOCUMENTACIÓN IEEE - división de tareas
+
+1. INTRODUCCIÓN:
+> 1.1 Propósito: BRAIAN
+
+> 1.2 Alcance: 
+
+> 1.3 Personal Involucrado: SOLE
+
+> 1.4 Divisiones, acrónimos y abreviaturas.
+
+> 1.5 Referencias: 
+
+> 1.6 Resumen: Mariquena
+
+2. DESCRIPCIÓN GENERAL:
+> 2.1 Perspectiva del producto: MAXI
+
+> 2.2 Funciones del producto: MAXI
+
+> 2.3 Características de los usuarios SOLE
+
+> 2.4 Restricciones: 
+
+
+3. REQUISITOS ESPECÍFICOS
+PRODUCT BACKLOG: 
+
+4. REQUERIMIENTOS FUNCIONALES
+Acá cada uno debería agregar un ítem correspondiente a su sección
+
+5. REQUERIMIENTOS NO FUNCIONALES
+Acá cada uno debería agregar un ítem correspondiente a su sección (si es necesario)
+
+
 Se plantea una posible reunión para el día martes para el cierre del sprint.
 
 ## Retrospective
