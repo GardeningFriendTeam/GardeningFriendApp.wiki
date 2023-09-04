@@ -22,12 +22,12 @@ Presentes:
 
 Maximiliano Nastrai compartió la maquetación de la app a desarrollar. Dividimos una sección/pantalla por integrante para que cada uno trabaje en ella: requerimientos funcionales, no funcionales, Historias de Usuarios (derivadas de los requerimientos) y Tareas dependientes de las US. Quedando así las tareas para cada uno:
 
-- Lucas Moyano:
+- Lucas Moyano: Perfil
 - Maximiliano Nicolás Nastrai: Recomendaciones 1.
 - Angelica Soledad Quiroz: Login.
-- Cristian Valles:
+- Cristian Valles: Recomendaciones 2
 - Francisco Ignacio Junco Lasagno: Inicio.
-- Fabián Paez:
+- Fabián Paez: Enciclopedia 2
 - Mariquena Allosa (mariquenaallosa): Enciclopedia 1.
 - Braian Maximiliano Oviedo: Registro.
 
