@@ -74,9 +74,9 @@ Realizada el día 05/09 a las 20:40hs.
 
 Presentes:
 
-- Angelica Soledad Quiroz (SoledadQuiroz)
-- Francisco Ignacio Junco Lasagno (FranJL075)
-- Braian Maximiliano Oviedo (BraianOviedo)
+- Angelica Soledad Quiroz
+- Fabián Paez
+- Braian Maximiliano Oviedo
 
 Revisión y últimas correcciones. Entrega del sprint.
 
