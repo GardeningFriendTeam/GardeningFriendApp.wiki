@@ -68,5 +68,17 @@ Acá cada uno debería agregar un ítem correspondiente a su sección (si es nec
 
 Se plantea una posible reunión para el día martes para el cierre del sprint.
 
+## Review
+
+Realizada el día 05/09 a las 20:40hs.
+
+Presentes:
+
+- Angelica Soledad Quiroz (SoledadQuiroz)
+- Francisco Ignacio Junco Lasagno (FranJL075)
+- Braian Maximiliano Oviedo (BraianOviedo)
+
+Revisión y últimas correcciones. Entrega del sprint.
+
 ## Retrospective
 Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%200/5049881)
