@@ -18,3 +18,16 @@ Presentes:
 - Lucas Moyano 
 
  Se realizó la reunión para analizar los requerimientos que plantean los profesores para este proyecto, dividir las tareas y organizar como trabajar en este sprint. 
+
+Dudas planteadas para preguntar a los profesores y poder avanzar:
+
+CRUD: ¿Solo de admin, tiene que tener acceso? ¿CRUD del usuario? ¿Tiene que guardar algún tipo de información? 
+
+Esperando respuesta en el foro por la tecnología que usar en la DB.
+
+Datos del usuario: id, correo, contraseña, usuario. Pensar las restricciones de seguridad.
+
+Datos del cultivo: id, nombre, tipo/clasificación, duración de crecimiento o similar, características/descripción, imagen?, región, temperatura recomendada y estación de siembra. Estos últimos datos son para utilizar al momento de filtrar recomendaciones.
+
+
+Maximiliano Nicolás Nastrai no pudo asistir por problemas de salud. Fabián Paez no pudo asistir por problema personal.
