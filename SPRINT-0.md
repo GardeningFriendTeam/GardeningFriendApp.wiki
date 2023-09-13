@@ -80,6 +80,6 @@ Presentes:
 
 Revisión y últimas correcciones. Entrega del sprint.
 
-Aclaraciones: El compañero Lucas Moyano no pudo completar sus tareas asignadas por motivos personales.
+Aclaraciones: El compañero Lucas Moyano no pudo participar activamente por no tener internet.
 ## Retrospective
 Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%200/5049881)
