@@ -31,3 +31,6 @@ Datos del cultivo: id, nombre, tipo/clasificación, duración de crecimiento o s
 
 
 Maximiliano Nicolás Nastrai no pudo asistir por problemas de salud. Fabián Paez no pudo asistir por problema personal.
+### NOTA
+
+Fabian Paez informó el 19/09 que no va a poder continuar en el proyecto este semestre.
