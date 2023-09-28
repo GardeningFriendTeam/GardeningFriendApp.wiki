@@ -34,3 +34,17 @@ Maximiliano Nicolás Nastrai no pudo asistir por problemas de salud. Fabián Pae
 ### NOTA
 
 Fabian Paez informó el 19/09 que no va a poder continuar en el proyecto este semestre.
+
+### División de tareas:
+
+## Review
+
+Realizada el día  a las hs.
+
+Presentes:
+
+
+Revisión y últimas correcciones. Entrega del sprint.
+
+## Retrospective
+Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%201/5078254)
