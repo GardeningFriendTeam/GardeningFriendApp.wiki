@@ -1,0 +1,27 @@
+***
+**30/09 al 27/10**
+
+**Scrum master: Quiroz, Angelica Soledad.**
+
+[ Documentación del proyecto IEEE830](https://docs.google.com/document/d/1BVSyEpB4cIowq7-qLGHVGBkFfquapBKP/edit)
+***
+
+## Sprint planning
+Realizada el día /10 a las : horas.
+ 
+Presentes:
+
+
+### División de tareas:
+
+## Review
+
+Realizada el día  a las hs.
+
+Presentes:
+
+
+Revisión y últimas correcciones. Entrega del sprint.
+
+## Retrospective
+Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%201/5078254)
