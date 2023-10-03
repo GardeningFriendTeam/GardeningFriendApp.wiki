@@ -7,13 +7,28 @@
 ***
 
 ## Sprint planning
-Realizada el día /10 a las : horas.
+Realizada el día 02/10 a las 21 horas.
+
+Se revisó los requerimientos para este sprint, fechas y tareas pendientes. Definición de base de datos. División de tareas.
  
 Presentes:
-
+- Angelica Quiroz
+- Francisco Junco Lasagno
+- Mariquena Allosa
+- Braian Oviedo
+- Lucas Moyano 
+- Cristian Valles
+- Maximiliano Nastrai
 
 ### División de tareas:
 
+- Angelica Quiroz: LOGIN
+- Francisco Junco Lasagno: INICIO
+- Mariquena Allosa: ENCICLOPEDIA
+- Braian Oviedo: REGISTRO
+- Lucas Moyano: PERFIL USUARIO
+- Cristian Valles: CONTACTO, PANEL ADMIN
+- Maximiliano Nastrai: RECOMENDACIONES, PANEL ADMIN
 ## Review
 
 Realizada el día  a las hs.
