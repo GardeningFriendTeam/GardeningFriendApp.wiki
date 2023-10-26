@@ -3,7 +3,7 @@
 
 **Scrum master: Quiroz, Angelica Soledad.**
 
-[ Documentación del proyecto IEEE830](https://docs.google.com/document/d/1BVSyEpB4cIowq7-qLGHVGBkFfquapBKP/edit)
+[ Documentación del proyecto IEEE830](https://docs.google.com/document/d/1lRg-yKvwBIguV8TajI58RLuEXQpCmc4c/edit#heading=h.l1xwn43o39lj)
 ***
 
 ## Sprint planning
