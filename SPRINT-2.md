@@ -25,10 +25,10 @@ Presentes:
 - Angelica Quiroz: LOGIN
 - Francisco Junco Lasagno: INICIO
 - Mariquena Allosa: ENCICLOPEDIA
-- Braian Oviedo: REGISTRO
+- Braian Oviedo: REGISTRO, NOTAS
 - Lucas Moyano: PERFIL USUARIO
 - Cristian Valles: CONTACTO, PANEL ADMIN
-- Maximiliano Nastrai: RECOMENDACIONES, PANEL ADMIN
+- Maximiliano Nastrai: RECOMENDACIONES, PANEL ADMIN Y FAVORITOS
 ## Review
 
 Realizada el día  a las hs.
