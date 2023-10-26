@@ -1,6 +1,7 @@
 # Sprint 2 - ENTREGA FINAL
 
 Se realizan los casos de prueba con la versión final de la aplicación.
+**Dejo lo planificado en imágenes, también está en la carpeta Testing del repositorio.**
 
 ![Casos de prueba GF_page-0001](https://github.com/GardeningFriendTeam/GardeningFriendApp/assets/87397976/1243116c-80c4-40a6-b5c5-8fd8104d6e29)
 ![Casos de prueba GF_page-0002](https://github.com/GardeningFriendTeam/GardeningFriendApp/assets/87397976/1ca2b760-3e53-4989-88ef-dc2fb918b8ad)
