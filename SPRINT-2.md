@@ -39,4 +39,4 @@ Presentes:
 Revisión y últimas correcciones. Entrega del sprint.
 
 ## Retrospective
-Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%201/5078254)
+Reflexión en el siguiente [tablero](https://ideaboardz.com/for/Sprint%202/5108646)
