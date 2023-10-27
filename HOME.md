@@ -1,11 +1,22 @@
-# Gardening Friend App
+# Enlaces a la documentación y los videos
 Proyecto integrador II - Aplicación Móvil sobre cultivos
 
-- Link video muestra navegación: https://www.loom.com/share/63aee668fad04bf1b2edbf2062ae7fef?sid=927b5baf-ef01-4d7b-8d30-3b3c88620c2e
-  
-- Link documentación IEEE: https://docs.google.com/document/d/1BVSyEpB4cIowq7-qLGHVGBkFfquapBKP/edit?usp=sharing&ouid=112446580819130115289&rtpof=true&sd=true
-- (en la sección "anexo" cerca del final del doc esta el esquema que detalla la navegabilidad y el diseño de la IU )
+- [Link al video](https://drive.google.com/file/d/1sjodT6R2mdePSmKMmSdzwP4XeugKVAAr/view?usp=sharing) de explicación técnica del código.
 
+- [Link al video](https://drive.google.com/file/d/1VIjhpI_Nku6v8bwuDAyCcFKDJtdoajDQ/view?usp=drive_link) sobre accesibilidad de la App.
+
+- [Link al video](https://www.loom.com/share/63aee668fad04bf1b2edbf2062ae7fef?sid=927b5baf-ef01-4d7b-8d30-3b3c88620c2e) que muestra la navegación.
+  
+- [Link a la documentación IEEE-830](https://docs.google.com/document/d/1lRg-yKvwBIguV8TajI58RLuEXQpCmc4c/edit?usp=drive_link&ouid=116033859405214608468&rtpof=true&sd=true) actualizada con las normas APA.
+  - (en la sección "anexo" cerca del final del doc esta el esquema que detalla la navegabilidad y el diseño de la IU )
+
+- [Link al Drive](https://drive.google.com/drive/folders/1jvOtI5ZTYeYy9Uwog_EuemVVGawyfB4N?usp=sharing) con toda la documentación del proyecto.
+
+- Descarga la versión 1.0 de nuestra App: [Gardening Friend v1.apk](https://drive.google.com/file/d/1J9ZS8jawghdPS9GDCG8Hn0-p5L570W4k/view?usp=sharing)
+
+- [Link al ZIP](https://drive.google.com/file/d/1pHD9osVugMQpW2kJladFfys5OeivdFMP/view?usp=drive_link) del proyecto exportado
+
+# Gardening Friend App
 
 ¡Bienvenido al repositorio de Gardening Friend, la aplicación nativa de Android para entusiastas de la jardinería y la agricultura! Esta aplicación se basa en nuestra aplicación web [Gardening Friend](https://github.com/SoledadQuiroz/FullStack-ProyectoIntegrador) y ofrece información, consejos y tutoriales sobre cultivos y huertos. Además, agregaremos emocionantes funcionalidades nuevas para brindarte una experiencia completa y conveniente en tu dispositivo móvil.
 
