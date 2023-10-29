@@ -1,3 +1,7 @@
+# Automatización con Selenium IDE
+
+El archivo .side está en el repositorio, en el siguiente [link](https://github.com/GardeningFriendTeam/GardeningFriendApp/tree/main/Documentaci%C3%B3n/Testing/Automatizacion%20con%20Selenium)
+
 # Sprint 2 - ENTREGA FINAL
 
 Se realizan los casos de prueba con la versión final de la aplicación.
