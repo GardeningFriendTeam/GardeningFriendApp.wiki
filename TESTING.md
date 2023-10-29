@@ -2,6 +2,8 @@
 
 El archivo .side está en el repositorio, en el siguiente [link](https://github.com/GardeningFriendTeam/GardeningFriendApp/tree/main/Documentaci%C3%B3n/Testing/Automatizacion%20con%20Selenium)
 
+[Link al video](https://drive.google.com/file/d/1VIjhpI_Nku6v8bwuDAyCcFKDJtdoajDQ/view?usp=drive_link) sobre accesibilidad de la App.
+
 # Sprint 2 - ENTREGA FINAL
 
 Se realizan los casos de prueba con la versión final de la aplicación.
