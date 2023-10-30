@@ -1,5 +1,5 @@
 ***
-**30/09 al 27/10**
+**30/09 al 29/10**
 
 **Scrum master: Quiroz, Angelica Soledad.**
 
