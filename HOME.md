@@ -1,4 +1,4 @@
-# Enlaces a la documentación y los videos
+## Enlaces a la documentación y los videos
 Proyecto integrador II - Aplicación Móvil sobre cultivos
 
 - [Link al video](https://drive.google.com/file/d/1sjodT6R2mdePSmKMmSdzwP4XeugKVAAr/view?usp=sharing) de explicación técnica del código.
@@ -16,11 +16,11 @@ Proyecto integrador II - Aplicación Móvil sobre cultivos
 
 - [Link al ZIP](https://drive.google.com/file/d/1pHD9osVugMQpW2kJladFfys5OeivdFMP/view?usp=drive_link) del proyecto exportado
 
-# Gardening Friend App
+## Gardening Friend App
 
 ¡Bienvenido al repositorio de Gardening Friend, la aplicación nativa de Android para entusiastas de la jardinería y la agricultura! Esta aplicación se basa en nuestra aplicación web [Gardening Friend](https://github.com/SoledadQuiroz/FullStack-ProyectoIntegrador) y ofrece información, consejos y tutoriales sobre cultivos y huertos. Además, agregaremos emocionantes funcionalidades nuevas para brindarte una experiencia completa y conveniente en tu dispositivo móvil.
 
-# Características a implementar
+## Características a implementar
 
 **Información Detallada:** Accede a una amplia gama de información sobre diversos cultivos y técnicas de jardinería. Desde consejos para el cuidado de plantas hasta calendarios de siembra, tenemos todo lo que necesitas para tener éxito en tu jardín.
 
@@ -30,14 +30,16 @@ Proyecto integrador II - Aplicación Móvil sobre cultivos
 
 **Comunidad Integrada:** Conéctate con otros entusiastas de la jardinería. Comparte tus éxitos, haz preguntas y aprende de la experiencia de otros.
 
-# Equipo
+## Equipo Scrum:
 
-- Lucas Moyano (lucasm22)
-- Maximiliano Nicolás Nastrai (maxtheprogrammer98)
-- Angelica Soledad Quiroz (SoledadQuiroz)
-- Cristian Valles (valles1710)
-- Francisco Ignacio Junco Lasagno (FranJL075)
-- Mariquena Allosa (mariquenaallosa)
-- Braian Maximiliano Oviedo (BraianOviedo)
+- **Scrum Master:** Braian Maximiliano Oviedo [(BraianOviedo)](https://github.com/BraianOviedo)
+- **Developer Team:**
+  - Maximiliano Nicolás Nastrai [(maxtheprogrammer98)](https://github.com/maxtheprogrammer98)
+  - Angelica Soledad Quiroz [(SoledadQuiroz)](https://github.com/SoledadQuiroz)
+  - Cristian Valles [(Valles1710)](https://github.com/valles1710)
+  - Mariquena Allosa [(mariquenaallosa)](https://github.com/mariquenaallosa)
+  - Tamara Sorsaburu [(TamiSorsaburu)](https://github.com/TamiSorsaburu)
+  - Evana Daniela Sabatella [(EvanaSabatella1989)](https://github.com/EvanaSabatella1989)
+  - Margarita Bravo [(Margarita-Bravo)](https://github.com/Margarita-Bravo)
 
 ¡Esperamos que disfrutes usando Gardening Friend tanto como nosotros disfrutamos creándolo! Si tienes preguntas, problemas o sugerencias, no dudes en abrir un issue en este repositorio. ¡Feliz jardinería! 🌱🌼🌿
