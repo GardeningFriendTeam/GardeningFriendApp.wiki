@@ -28,7 +28,7 @@ Proyecto integrador II - Aplicación Móvil sobre cultivos
 
 **Seguimiento Personalizado:** Crea un perfil personalizado para tus cultivos y huertos. Lleva un registro del progreso, establece recordatorios de riego y fertilización, y recibe recomendaciones personalizadas según tus plantas y ubicación.
 
-**Comunidad Integrada:** Conéctate con otros entusiastas de la jardinería. Comparte tus éxitos, haz preguntas y aprende de la experiencia de otros.
+**Nuevas Funciones:** Se agregaran nuevas funciones tales como **Identificador de plantas/cultivos** donde los usuarios podrán cargar una imagen para su reconocimiento, **Pronostico del clima** para estar al tanto sobre las condiciones meteorológicas y estar preparado ante cualquier situación y **Recetas de cocina** para que los usuarios puedan saber que cocinar con los cultivos de sus huertos.
 
 ## Equipo Scrum:
 
