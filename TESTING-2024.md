@@ -1,0 +1,1 @@
+Se realizan los casos de prueba con la versión final de la aplicación. Dejo lo planificado en imágenes, también está en la carpeta Testing del repositorio.
