@@ -14,7 +14,7 @@ Fecha de cierre: 03/06/2024
 
 
 ## Registro de reuniones
-**Realizada el día martes 22/05**
+**Realizada el día martes 21/05**
 
 Se realizó una videollamada a través de Meet y se dividieron las tareas para realizar las mejoraras en la app movil. 
 
