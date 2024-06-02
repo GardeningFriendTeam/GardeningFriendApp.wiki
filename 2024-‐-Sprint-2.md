@@ -14,6 +14,18 @@ Fecha de cierre: 03/06/2024
 
 
 ## Registro de reuniones
+**Realizada el día martes 22/05**
+
+Se realizó una videollamada a través de Meet y se dividieron las tareas para realizar las mejoraras en la app movil. 
+
+Se agregaron las siguientes mejoras:
+  - Implementación de la sección recetas de cocina que utilicen los productos de cultivo en la huerta del usuario para aprovechar mejor las cosechas.
+  - Implementación de la sección clima para ver los detalles de una región seleccionada para planificar mejorar las actividades de jardinería del usuario.
+  - Implementación de un asistente IA, para que el usuario pueda subir la foto de una planta y la IA la identifique y proporcione al usuario información sobre ella.
+  - Se agrego una barra de menú inferior, para que haya una mejor interfaz de usuario.
+
+Asi mismo, se siguió en comunicación continua a travez de Whatsapp, para mejorar pequeños errores que iban ocurriendo
+a travéz del proyecto.
 
 ## Sugerencias
 [Aquí](https://www.notion.so/2f37469426724a60abe9cdadd84537c9?v=1edb580577f842f88ef82ee986463db0&pvs=4) podrán encontrar un mural con las sugerencias debatidas sobre el producto presentado en la misma “mejoras”, “ideas/próximos pasos” y otra “¿qué te gustó?”.
